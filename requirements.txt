@@ -1,0 +1,12 @@
+# One environment for every sprint (1-5) and the path finder. Python 3.11 or 3.12.
+numpy
+scipy
+pandas
+matplotlib
+rasterio
+geopandas
+pyogrio
+pyarrow
+shapely
+scikit-learn>=1.6
+joblib

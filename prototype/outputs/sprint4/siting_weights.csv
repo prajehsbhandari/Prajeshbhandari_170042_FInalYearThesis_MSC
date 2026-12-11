@@ -1,0 +1,7 @@
+criterion,column,benefit,ahp,entropy,equal
+power (kW),kw,True,0.2698,0.2657,0.1667
+irrigable cropland (ha),irrigable_ha,True,0.1485,0.6417,0.1667
+canal length (build cost),canal_m,False,0.0817,0.016,0.1667
+hillslope under canal (landslide proxy),mean_slope_deg,False,0.2698,0.0675,0.1667
+canal on flood-prone ground,canal_flood_share,False,0.1485,0.0066,0.1667
+head disagreement between DEMs,dem_disagreement,False,0.0817,0.0025,0.1667

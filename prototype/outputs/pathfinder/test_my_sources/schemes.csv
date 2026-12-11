@@ -1,0 +1,3 @@
+scheme_id,source,catch_km2,q_ls,feasible,b_options,longest_canal_m,a_lon,a_lat,a_elev_m,canal_m,b_water_level_m,c_river_level_m,head_m,penstock_m,kw,size,mean_canal_slope_deg,command_ha,a_palika,district,b_palika,c_palika,crosses_palikas
+0,yours,24.0,120.0,True,31041,4000,84.69199098440289,28.10417886083526,749.9,4000.0,722.2,564.2,158.0,495.0,93.0,micro,21.8,135.4,Sulikot,GORKHA,Sulikot,Siranchok,True
+1,yours,0.2,0.7,False,0,4000,84.65835339313506,28.092780888598252,593.5,,,,,,,,,,Siranchok,GORKHA,,,False

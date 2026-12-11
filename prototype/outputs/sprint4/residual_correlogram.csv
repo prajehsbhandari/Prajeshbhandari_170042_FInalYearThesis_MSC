@@ -1,0 +1,13 @@
+variable,band_km,pairs,correlation
+canal label,0-0.25,2795,0.8555
+canal label,0.25-0.5,4863,0.6276
+canal label,0.5-1,14489,0.3747
+canal label,1-2,47906,0.0739
+canal label,2-4,142921,-0.0563
+canal label,4-8,297170,-0.0461
+RF residual,0-0.25,2795,0.802
+RF residual,0.25-0.5,4863,0.5438
+RF residual,0.5-1,14489,0.3067
+RF residual,1-2,47906,0.0623
+RF residual,2-4,142921,-0.0179
+RF residual,4-8,297170,-0.0289

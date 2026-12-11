@@ -1,0 +1,3 @@
+n,bias_m,sd_m,loa_low,loa_high,rmse_m,nmad_m,where
+5309,-4.665,32.258,-67.89,58.56,32.59,4.568,all canal cells
+5189,-5.466,6.05,-17.325,6.392,8.153,4.427,without gross errors

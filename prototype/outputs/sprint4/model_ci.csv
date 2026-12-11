@@ -1,0 +1,4 @@
+model,roc_auc,auc_low,auc_high,avg_precision,ap_low,ap_high
+A slope-only logistic,0.6388,0.6041,0.6906,0.3424,0.3118,0.3887
+B all-feature logistic,0.7726,0.7182,0.8328,0.4751,0.3974,0.5693
+C random forest,0.8021,0.755,0.8498,0.557,0.4653,0.6593

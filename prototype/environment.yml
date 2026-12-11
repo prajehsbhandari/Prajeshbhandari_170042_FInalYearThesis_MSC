@@ -1,0 +1,18 @@
+# One environment for the whole prototype (sprints 1-4).
+#   conda env create -f environment.yml
+#   conda activate mhp
+name: mhp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - rasterio
+  - geopandas
+  - pyogrio
+  - pyarrow
+  - scikit-learn>=1.6
+  - joblib

@@ -1,0 +1,14 @@
+{
+  "run": "Ajirkot_Siranchok",
+  "region": 3,
+  "dry_date": "04-15",
+  "schemes": 45,
+  "pass_all": 45,
+  "canal_velocity_fail": 0,
+  "canal_supercritical": 0,
+  "penstock_trial_too_small": 0,
+  "flood_wall_needed": 9,
+  "total_kw_pathfinder": 3014.5,
+  "total_kw_aepc": 4160.2,
+  "micro_schemes": 34
+}

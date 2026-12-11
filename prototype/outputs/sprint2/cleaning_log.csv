@@ -1,0 +1,9 @@
+step,canals_left
+"raw waterways (canal, ditch, drain)",1265
+R1 line geometries only,1255
+R2 inside Nepal,1251
+R3 class canal or ditch (drop 'drain'),995
+R4 drop names that describe drinking-water pipes,994
+R5 at least 150 m long,507
+R6 hill terrain (relief >= 100 m within ~500 m),173
+R7 gravity-plausible (end-to-end DEM gradient <= 8%),134

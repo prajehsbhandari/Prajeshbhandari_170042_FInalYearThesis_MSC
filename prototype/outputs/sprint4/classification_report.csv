@@ -1,0 +1,4 @@
+model,precision,recall,f1,mcc,brier,tp,fp,fn,tn
+A slope-only logistic,0.3506,0.668,0.4598,0.2215,0.1793,3760,6966,1869,9921
+B all-feature logistic,0.4304,0.7175,0.538,0.3521,0.1559,4039,5346,1590,11541
+C random forest,0.4331,0.8087,0.5641,0.3956,0.1467,4552,5959,1077,10928

@@ -1,0 +1,29 @@
+{
+  "schemes": 295,
+  "head_gross_errors": 4,
+  "head_bias_m": 2.8194,
+  "head_sd_diff_m": 9.3906,
+  "head_nmad_diff_m": 6.7109,
+  "head_loa_m": [
+    -15.58622587086775,
+    21.22495154489723
+  ],
+  "head_error_sd_per_dem_m": 6.6402,
+  "head_relative_median": 0.128,
+  "head_ccc": 0.9663,
+  "head_spearman": 0.9605,
+  "kw_rank_kendall_tau": 0.8291,
+  "size_class_changes": 2,
+  "wilcoxon_head_p": 0.0,
+  "profile_noise_median_cop_m": 4.0729,
+  "profile_noise_median_srtm_m": 4.1401,
+  "design_drop_per_cell_m": 0.2,
+  "canal_cells": 5309,
+  "canal_gross_error_share": 0.0226,
+  "canal_bias_m": -5.4661,
+  "canal_loa_m": [
+    -17.324754042561192,
+    6.392473824642277
+  ],
+  "slope_vs_abs_diff_spearman": 0.3537
+}

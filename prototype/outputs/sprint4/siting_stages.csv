@@ -1,0 +1,9 @@
+stage,schemes_left,removed
+candidate intakes,330,0
+gravity-feasible canal found,295,35
+micro scale (<= 100 kW),288,7
+design flow >= 10 l/s,284,4
+head >= 13.0 m (above DEM error x 1.96),252,32
+<= 20% of canal on flood-prone ground,247,5
+mean canal hillslope <= 35 deg,235,12
+grid-distance economic screen: NOT APPLIED (no grid-line data),235,0

@@ -1,0 +1,2 @@
+target,C,a,b,source
+11-month flow,,,,"Fill C, a and b from the regional low-flow method in Chitrakar (2004) AEPC Design Aids Manual (WECS/DHM 1990). Q = C * A^a * MWI^b in m3/s. Leave empty to use the rainfall-scaled placeholder."

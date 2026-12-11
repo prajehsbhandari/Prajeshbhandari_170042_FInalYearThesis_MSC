@@ -1,0 +1,4 @@
+method,feasible,canals,rate,ci95_low,ci95_high,median_offset_m,median_coverage
+learned,90,94,0.9574,0.8956,0.9833,19.0019,1.0
+slope,90,94,0.9574,0.8956,0.9833,19.7351,1.0
+straight,94,94,1.0,0.9607,1.0,41.3025,0.7185
